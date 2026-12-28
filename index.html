@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="theme-color" content="#ff8fb1" />
 <meta name="apple-mobile-web-app-capable" content="yes" />
-<title>小账本 · 甜甜记账</title>
+<title>菲菲记账本</title>
 <style>
   :root{
     --bg:#fff7f9; --card:#ffffff; --ink:#3f2d35; --sub:#a7959c; --line:#f7e7ed;
@@ -761,7 +761,7 @@
       </div>
       <div class="hint">换设备或清缓存前记得先导出；导入会覆盖当前所有记录、分类和预算。</div>
     </div>
-    <div class="foot-note">小账本 · 本地离线版 🎀<br>所有数据只保存在你的浏览器里</div>`;
+    <div class="foot-note">菲菲记账本 · 本地离线版 🎀<br>所有数据只保存在你的浏览器里</div>`;
   }
 
   /* ================= 数据操作 ================= */
@@ -818,7 +818,7 @@
     const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
     const a = document.createElement('a');
     a.href = URL.createObjectURL(blob);
-    a.download = `小账本备份-${todayStr()}.json`;
+    a.download = `菲菲记账本备份-${todayStr()}.json`;
     document.body.appendChild(a);
     a.click();
     a.remove();
